@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="hud_brand_title">JARVIS</string>
+    <string name="hud_brand_subtitle">TELUGU AI CORE</string>
+
+    <!-- Navigation -->
+    <string name="nav_hud">HUD</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Visual States -->
+    <string name="state_idle">IDLE</string>
+    <string name="state_idle_te">సర్, నేను సిద్ధంగా ఉన్నాను</string>
+    <string name="state_listening">LISTENING</string>
+    <string name="state_listening_te">వినబడుతోంది సర్...</string>
+    <string name="state_thinking">THINKING</string>
+    <string name="state_thinking_te">ఆలోచిస్తున్నాను సర్...</string>
+    <string name="state_speaking">SPEAKING</string>
+    <string name="state_speaking_te">చెబుతున్నాను సర్...</string>
+    <string name="state_error">ERROR</string>
+    <string name="state_error_te">లోపం సంభవించింది సర్</string>
+
+    <!-- API Status -->
+    <string name="api_status_ready">GEMINI READY</string>
+    <string name="api_status_active">GEMINI ACTIVE</string>
+    <string name="api_status_offline">OFFLINE</string>
+    <string name="api_status_error">API ISSUE</string>
+
+    <!-- HUD Controls -->
+    <string name="hud_mic_cd">Activate microphone</string>
+    <string name="hud_mic_stop_cd">Stop listening</string>
+    <string name="hud_tts_stop_cd">Stop speaking</string>
+    <string name="hud_tts_repeat_cd">Repeat last answer</string>
+    <string name="hud_send_cd">Send message</string>
+    <string name="hud_input_placeholder">తెలుగు లేదా English లో అడగండి...</string>
+    <string name="hud_empty_title">నమస్కారం సర్</string>
+    <string name="hud_empty_subtitle">మైక్రోఫోన్ నొక్కి మాట్లాడండి లేదా క్రింద టైప్ చేయండి.</string>
+    <string name="hud_retry">మళ్లీ ప్రయత్నించండి</string>
+    <string name="hud_dismiss">మూసివేయి</string>
+    <string name="hud_memory_prompt_title">మెమరీలో సేవ్ చేయాలా సర్?</string>
+    <string name="hud_memory_save">సేవ్ చేయి</string>
+    <string name="hud_memory_skip">వద్దు</string>
+    <string name="hud_stop_speaking_btn">ఆపు</string>
+    <string name="hud_mic_permission_denied">సర్, వాయిస్ ఇన్‌పుట్ కోసం మైక్రోఫోన్ అనుమతి అవసరం.</string>
+    <string name="hud_grant_permission">అనుమతి ఇవ్వు</string>
+
+    <!-- Quick Voice Commands -->
+    <string name="cmd_hi">హాయ్ జార్విస్</string>
+    <string name="cmd_listen">జార్విస్ విను</string>
+    <string name="cmd_stop">జార్విస్ ఆపు</string>
+    <string name="cmd_repeat">జార్విస్ మళ్లీ చెప్పు</string>
+    <string name="cmd_help">జార్విస్ సహాయం చేయి</string>
+
+    <!-- Memory Screen -->
+    <string name="memory_title">LOCAL MEMORY</string>
+    <string name="memory_subtitle">SQLite encrypted-ready local store • No API keys stored</string>
+    <string name="memory_add_cd">Add memory</string>
+    <string name="memory_edit_cd">Edit memory</string>
+    <string name="memory_delete_cd">Delete memory</string>
+    <string name="memory_empty_title">మెమరీ ఖాళీగా ఉంది</string>
+    <string name="memory_empty_subtitle">మీ అభిరుచులు, రిమైండర్‌లు లేదా తరచుగా వాడే ఆదేశాలను జోడించండి.</string>
+    <string name="memory_clear_history">చరిత్రను తొలగించు</string>
+    <string name="memory_summarize_history">సంగ్రహించు</string>
+    <string name="memory_history_header">సంభాషణ చరిత్ర</string>
+    <string name="memory_records_header">సేవ్ చేసిన జ్ఞాపకాలు</string>
+    <string name="memory_security_notice">పాస్‌వర్డ్‌లు మరియు API కీలను ఎప్పుడూ మెమరీలో సేవ్ చేయదు.</string>
+    <string name="memory_dialog_add">కొత్త మెమరీ</string>
+    <string name="memory_dialog_edit">మెమరీ సవరించు</string>
+    <string name="memory_field_title">శీర్షిక</string>
+    <string name="memory_field_content">వివరాలు</string>
+    <string name="memory_cancel">రద్దు</string>
+    <string name="memory_confirm_clear_title">చరిత్రను తొలగించాలా?</string>
+    <string name="memory_confirm_clear_body">మొత్తం స్థానిక సంభాషణ చరిత్ర శాశ్వతంగా తొలగించబడుతుంది.</string>
+    <string name="memory_delete">తొలగించు</string>
+    <string name="cat_all">అన్నీ</string>
+    <string name="cat_preference">అభిరుచులు</string>
+    <string name="cat_language">భాష</string>
+    <string name="cat_command">ఆదేశాలు</string>
+    <string name="cat_reminder">రిమైండర్లు</string>
+    <string name="cat_config">కాన్ఫిగ్</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">SYSTEM CONFIG</string>
+    <string name="settings_subtitle">Gemini AI • Voice Engine • Security</string>
+    <string name="settings_section_ai">GOOGLE GEMINI ENGINE</string>
+    <string name="settings_section_voice">VOICE ENGINE (STT &amp; TTS)</string>
+    <string name="settings_section_security">SECURITY &amp; CREDENTIALS</string>
+    <string name="settings_section_env">ANDROID &amp; TERMUX STATUS</string>
+    <string name="settings_auto_speak">స్వయంచాలకంగా మాట్లాడు (Auto TTS)</string>
+    <string name="settings_speech_speed">మాట వేగం</string>
+    <string name="settings_speech_pitch">స్వర పిచ్</string>
+    <string name="settings_test_voice">వాయిస్ పరీక్షించు</string>
+    <string name="settings_stop_voice">వాయిస్ ఆపు</string>
+    <string name="settings_context_window">కాంటెక్స్ట్ సందేశాల పరిమితి</string>
+    <string name="settings_language_label">ప్రధాన భాష</string>
+</resources>
